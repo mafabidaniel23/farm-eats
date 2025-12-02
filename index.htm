@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEats Uganda - Grow Smart, Eat Healthy, Sell Better</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Language Selector -->
+    <div class="language-selector">
+        <span>Language:</span>
+        <select id="languageSelect">
+            <option value="en">English</option>
+            <option value="lg">Luganda</option>
+            <option value="rn">Runyankole</option>
+            <option value="ac">Acholi</option>
+            <option value="te">Ateso</option>
+        </select>
+        <button class="voice-reader-btn" aria-label="Read page aloud">
+            <i class="fas fa-volume-up"></i> Listen
+        </button>
+    </div>
+
+    <!-- Header/Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-area">
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <h1>FarmEats <span class="uganda">Uganda</span></h1>
+                </div>
+                <p class="tagline">Grow Smart, Eat Healthy, Sell Better</p>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#learn"><i class="fas fa-book-open"></i> Learn</a></li>
+                    <li><a href="#weather"><i class="fas fa-cloud-sun"></i> Weather</a></li>
+                    <li><a href="#tools"><i class="fas fa-tools"></i> Tools</a></li>
+                    <li><a href="#market"><i class="fas fa-chart-line"></i> Market</a></li>
+                    <li><a href="#community"><i class="fas fa-users"></i> Community</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <h3>FarmEats Menu</h3>
+            <button class="close-mobile-nav" id="closeMobileNav">&times;</button>
+        </div>
+        
+        <div class="mobile-language-selector">
+            <label for="mobileLanguage">Language:</label>
+            <select id="mobileLanguage">
+                <option value="en">English</option>
+                <option value="lg">Luganda</option>
+                <option value="rn">Runyankole</option>
+                <option value="ac">Acholi</option>
+                <option value="te">Ateso</option>
+            </select>
+        </div>
+        
+        <ul>
+            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#learn"><i class="fas fa-seedling"></i> Vegetable Hub</a></li>
+            <li><a href="#weather"><i class="fas fa-cloud-sun-rain"></i> Weather Guide</a></li>
+            <li><a href="#soil"><i class="fas fa-mountain"></i> Soil Testing</a></li>
+            <li><a href="#pests"><i class="fas fa-bug"></i> Pests & Diseases</a></li>
+            <li><a href="#market"><i class="fas fa-shopping-cart"></i> Market Prices</a></li>
+            <li><a href="#courses"><i class="fas fa-graduation-cap"></i> Training Courses</a></li>
+            <li><a href="#tools"><i class="fas fa-calculator"></i> Farming Tools</a></li>
+            <li><a href="#community"><i class="fas fa-comments"></i> Community</a></li>
+            <li><a href="#regional"><i class="fas fa-map-marked-alt"></i> Regional Guide</a></li>
+            <li><a href="#resources"><i class="fas fa-download"></i> Resources</a></li>
+            <li><a href="#shop"><i class="fas fa-store"></i> Input Shop</a></li>
+            <li><a href="#support"><i class="fas fa-headset"></i> Support</a></li>
+        </ul>
+        
+        <div class="mobile-nav-footer">
+            <button class="btn-offline" style="width: 100%; margin-bottom: 10px;">
+                <i class="fas fa-download"></i> Save for Offline
+            </button>
+            <button class="btn-whatsapp" style="width: 100%;">
+                <i class="fab fa-whatsapp"></i> WhatsApp Support
+            </button>
+            <p style="margin-top: 15px; font-size: 12px; color: var(--text-light);">
+                24/7 Support: 0800 FARM EATS
+            </p>
+        </div>
+    </nav>
+
+    <!-- Main Content (rest of the HTML remains the same) -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Grow Profitable Vegetables in Uganda</h2>
+                <p>Learn modern farming techniques for 10 popular vegetables. Get expert advice, weather alerts, and market prices.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" id="startLearningBtn">
+                        <i class="fas fa-play-circle"></i> Start Learning Free
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-cloud-download-alt"></i> Download Guides
+                    </button>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">Farmers Trained</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label">Vegetables</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Expert Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ugandan farmer harvesting vegetables">
+            </div>
+        </section>
+
+        <!-- Featured Vegetables Section -->
+        <section class="featured-section" id="learn">
+            <h2><i class="fas fa-star"></i> Featured Vegetables of the Season</h2>
+            <div class="vegetables-grid" id="featuredVegetables">
+                <!-- Dynamic content from JavaScript -->
+            </div>
+        </section>
+
+        <!-- Weather Dashboard -->
+        <section class="weather-section" id="weather">
+            <h2><i class="fas fa-cloud-sun-rain"></i> Weather Highlights</h2>
+            <div class="weather-dashboard">
+                <div class="weather-card main-weather">
+                    <h3>Kampala Region</h3>
+                    <div class="weather-info">
+                        <i class="fas fa-cloud-sun fa-3x"></i>
+                        <div class="temp">27°C</div>
+                        <div class="condition">Partly Cloudy</div>
+                        <div class="rainfall">Rainfall: 15mm expected</div>
+                    </div>
+                    <div class="weather-alert">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Good planting conditions this week
+                    </div>
+                </div>
+                
+                <div class="weather-regions">
+                    <div class="region-weather">
+                        <h4><i class="fas fa-map-marker-alt"></i> Gulu</h4>
+                        <div>29°C • Sunny</div>
+                        <div class="rain-indicator">Low rain expected</div>
+                    </div>
+                    <div class="region-weather">
+                        <h4><i class="fas fa-map-marker-alt"></i> Mbarara</h4>
+                        <div>26°C • Cloudy</div>
+                        <div class="rain-indicator">Medium rain expected</div>
+                    </div>
+                    <div class="region-weather">
+                        <h4><i class="fas fa-map-marker-alt"></i> Jinja</h4>
+                        <div>28°C • Partly Cloudy</div>
+                        <div class="rain-indicator">Light rain expected</div>
+                    </div>
+                    <div class="region-weather">
+                        <h4><i class="fas fa-map-marker-alt"></i> Arua</h4>
+                        <div>31°C • Sunny</div>
+                        <div class="rain-indicator">No rain expected</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Tools Section -->
+        <section class="tools-section" id="tools">
+            <h2><i class="fas fa-tools"></i> Farming Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-card" data-tool="calendar">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Planting Calendar</h3>
+                    <p>Best planting dates for your region</p>
+                </div>
+                <div class="tool-card" data-tool="pest">
+                    <i class="fas fa-bug"></i>
+                    <h3>Pest Diagnosis</h3>
+                    <p>Identify pests from photos</p>
+                </div>
+                <div class="tool-card" data-tool="calculator">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Profit Calculator</h3>
+                    <p>Calculate costs & profits</p>
+                </div>
+                <div class="tool-card" data-tool="spacing">
+                    <i class="fas fa-ruler-combined"></i>
+                    <h3>Spacing Calculator</h3>
+                    <p>Optimal plant spacing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section class="stories-section" id="community">
+            <h2><i class="fas fa-trophy"></i> Success Stories</h2>
+            <div class="stories-carousel">
+                <div class="story-card">
+                    <img src="https://www.matookerepublic.com/wp-content/uploads/2018/02/1200-152969385-staking-tomato-plants.jpg" alt="Farmer John">
+                    <div class="story-content">
+                        <h3>John from Mpigi</h3>
+                        <p>"Using FarmEats guides, I doubled my tomato yield from 5 to 10 tons per acre!"</p>
+                        <div class="crop-tag">Tomatoes</div>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <img src="https://i.ytimg.com/vi/nw5Hig9VqPI/maxresdefault.jpg" alt="Farmer Sarah">
+                    <div class="story-content">
+                        <h3>Sarah from Lira</h3>
+                        <p>"The pest diagnosis tool saved my cabbage farm from destruction. Highly recommended!"</p>
+                        <div class="crop-tag">Cabbage</div>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <img src="https://potentash.com/wp-content/uploads/2018/05/growing-sukuma-wiki-kales-planting-vegetables-growing-kale.jpg" alt="Farmer David">
+                    <div class="story-content">
+                        <h3>David from Masaka</h3>
+                        <p>"Market price updates helped me get better deals for my sukuma wiki."</p>
+                        <div class="crop-tag">Sukuma Wiki</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Prices -->
+        <section class="market-section" id="market">
+            <h2><i class="fas fa-chart-line"></i> Today's Market Prices</h2>
+            <div class="market-table-container">
+                <table class="market-table">
+                    <thead>
+                        <tr>
+                            <th>Vegetable</th>
+                            <th>Owino Market</th>
+                            <th>Kalerwe</th>
+                            <th>Gulu Main</th>
+                            <th>Trend</th>
+                        </tr>
+                    </thead>
+                    <tbody id="marketPrices">
+                        <!-- Dynamic content from JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Emergency Alert -->
+        <div class="emergency-alert" id="emergencyAlert">
+            <i class="fas fa-exclamation-circle"></i>
+            <span>Pest Alert: Armyworms reported in Central Region. Click for prevention tips.</span>
+            <button class="close-alert">&times;</button>
+        </div>
+
+        <!-- Regional Guide -->
+        <section class="regions-section">
+            <h2><i class="fas fa-map-marked-alt"></i> Regional Farming Guide</h2>
+            <div class="regions-grid">
+                <div class="region-card" data-region="central">
+                    <h3>Central Region</h3>
+                    <p>Best for: Tomatoes, Cabbage, Nakati</p>
+                    <button class="btn-region">View Guide</button>
+                </div>
+                <div class="region-card" data-region="eastern">
+                    <h3>Eastern Region</h3>
+                    <p>Best for: Sukuma Wiki, Dodo, Onions</p>
+                    <button class="btn-region">View Guide</button>
+                </div>
+                <div class="region-card" data-region="northern">
+                    <h3>Northern Region</h3>
+                    <p>Best for: Okra, Malakwang, Carrots</p>
+                    <button class="btn-region">View Guide</button>
+                </div>
+                <div class="region-card" data-region="western">
+                    <h3>Western Region</h3>
+                    <p>Best for: Spinach, Cabbage, Tomatoes</p>
+                    <button class="btn-region">View Guide</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>FarmEats Uganda</h3>
+                    <p>Empowering Ugandan farmers with modern, sustainable vegetable farming techniques.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#learn">Vegetable Guides</a></li>
+                        <li><a href="#weather">Weather Forecast</a></li>
+                        <li><a href="#pests">Pest Control</a></li>
+                        <li><a href="#market">Market Prices</a></li>
+                        <li><a href="#courses">Training Courses</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> WhatsApp: +256 700 123456</li>
+                        <li><i class="fas fa-phone"></i> Toll-free: 0800 FARM EATS</li>
+                        <li><i class="fas fa-envelope"></i> help@farmeats.ug</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Kampala, Uganda</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Partners</h3>
+                    <div class="partner-logos">
+                        <div class="partner-logo">MAAIF</div>
+                        <div class="partner-logo">NARO</div>
+                        <div class="partner-logo">FAO</div>
+                    </div>
+                    <p class="copyright">© 2024 FarmEats Uganda. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Works on low-end phones • Offline mode available • Voice reading support</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tool Modals -->
+    <div class="modal" id="toolModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Chat Widget -->
+    <div class="whatsapp-widget" id="whatsappWidget">
+        <div class="whatsapp-header">
+            <i class="fab fa-whatsapp"></i>
+            <span>FarmEats Support</span>
+            <button class="minimize-chat">−</button>
+        </div>
+        <div class="whatsapp-body">
+            <div class="chat-message bot">
+                Hello! How can we help you today?
+            </div>
+            <div class="quick-questions">
+                <button class="quick-question" data-question="Pest problem">Pest problem</button>
+                <button class="quick-question" data-question="Market prices">Market prices</button>
+                <button class="quick-question" data-question="Weather forecast">Weather forecast</button>
+            </div>
+        </div>
+        <div class="whatsapp-input">
+            <input type="text" placeholder="Type your message...">
+            <button><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="whatsapp-toggle" id="whatsappToggle">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
